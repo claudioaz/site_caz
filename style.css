@@ -282,3 +282,13 @@ h2 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); line-height: 1.2; letter-spacing: 
   .hero-actions .btn { width: 100%; }
   .contact-form, .edu-main, .edu-courses { padding: 22px; }
 }
+
+@media (max-width: 560px) {
+  .container { width: calc(100% - 32px); }
+  .steps, .facts { grid-template-columns: 1fr; }
+  .skills-grid, .projects-grid { grid-template-columns: 1fr; }
+  .mini-dash { right: 0; }
+  .hero-actions .btn { width: 100%; }
+  .contact-form, .edu-main, .edu-courses { padding: 22px; }
+}
+
